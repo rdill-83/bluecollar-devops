@@ -27,7 +27,7 @@ A few hours of scripting on my part eliminated hours of repetitive manual data e
 Active Directory PowerShell Module & appropriate Active Directory Permissions. 
 
 ### PowerShell Script:
-```
+```powershell
 # UKG / ADUser - Title / Dept / Mgr Update - Automated Value Update
 # Author: Russell Dilly
 # Cobbled Together from 3 Different Existing Powershell Scripts - Code is non-Pretty
