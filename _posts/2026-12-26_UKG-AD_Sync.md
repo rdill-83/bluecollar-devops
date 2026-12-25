@@ -29,7 +29,7 @@ Active Directory PowerShell Module & appropriate Active Directory Permissions.
 ### PowerShell Script:
 ```powershell
 # UKG / ADUser - Title / Dept / Mgr Update - Automated Value Update
-# Author: Russell Dilly
+# Author: Russell D
 # Cobbled Together from 3 Different Existing Powershell Scripts - Code is non-Pretty
 
 ### Section 1 - UKG CSV Modifications Component:
