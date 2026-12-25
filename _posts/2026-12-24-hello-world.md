@@ -1,3 +1,11 @@
+---
+title: "Hello World"
+date: 2026-12-24
+# categories: [General]
+# tags: [ introduction ]
+# pin: [ true ]
+---
+
 Hello World!
 
 After 2 decades in IT, I figured it was time to start publishing some of what I've learned along the way.
