@@ -357,3 +357,6 @@ foreach ($user in $diffUsers) {
 
 Get-ChildItem | Where {$_.Name -like '*.csv'} | Move-Item -Destination $origDir
 ```
+
+### Conclusion:
+That was a doozy of a first post.
