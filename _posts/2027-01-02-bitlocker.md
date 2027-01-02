@@ -1,5 +1,19 @@
 # BitLocker-Encryption_Enforce
 
+---
+title: ""
+date: 2027-01-02
+categories: [Systems Engineering, Active Directory, PowerShell, Encryption]
+tags: [ powershell, active-directory, bitlocker, automation ]
+description:  via PowerShell.
+# pin: [ true | false ]
+---
+
+### Operational Context & Objective:
+
+### Prerequisites:
+
+### PowerShell Script:
 ```
 $DCIP = ([System.DirectoryServices.ActiveDirectory.Domain]::GetComputerDomain().FindDomainController()).IPAddress
 
@@ -25,3 +39,5 @@ if ($BLV.VolumeStatus -ne 'FullyEncrypted' ) {
         # Write-Host "your drive is encrypted" | out-Null
 }
 ```
+
+### Conclusion:
