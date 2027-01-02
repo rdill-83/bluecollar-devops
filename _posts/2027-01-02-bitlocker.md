@@ -3,7 +3,7 @@ title: "Enforcing BitLocker Encryption via PowerShell & Group Policy"
 date: 2027-01-02
 categories: [Systems Engineering, Active Directory, PowerShell, BitLocker, Encryption]
 tags: [ powershell, active-directory, bitlocker, automation ]
-description: Automating BitLocker encryption & Active Directory recovery key backup via PowerShell & Group Policy..
+description: Automating BitLocker encryption & Active Directory recovery key backup via PowerShell & Group Policy.
 # pin: [ true | false ]
 ---
 
