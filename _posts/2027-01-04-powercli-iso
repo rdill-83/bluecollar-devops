@@ -1,9 +1,9 @@
 ---
-title: ""
+title: "Bulk Ejection of Mounted ISOs via PowerCLI"
 date: 2027-01-04
 categories: [Systems Engineering, PowerShell, PowerCLI, VMWare, ESXI]
 tags: [ powershell, powercli, vmware, esxi ]
-description: 
+description: Ejecting mounted ISOs & disconnecting virtual CD/DVD drives across vCenters, Datacenters, Clusters & ESXi Hosts via PowerCLI.
 # pin: [ true | false ]
 ---
 
