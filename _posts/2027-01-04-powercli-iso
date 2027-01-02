@@ -6,3 +6,60 @@ tags: [ powershell, powercli, vmware, esxi ]
 description: 
 # pin: [ true | false ]
 ---
+
+### Operational Context & Objective:
+Ejecting mounted ISO images is easily overlooked task after VM provisioning & can become an unnecessary headache during ESXi host maintenance or VM migrations.
+
+Rather than manually ejecting mounted ISOs from each VM through the web GUI, a few lines of PowerCLI can accomplish the same task across an entire vCenter, Datacenter, Cluster or ESXi Host.
+
+### Prerequisites:
+- VMware PowerCLI module
+- Established connection to vCenter via PowerCLI's `Connect-VIServer`
+
+### PowerShell Script(s):
+
+#### **1 - vCenter-Wide**
+```powershell
+$VMs = Get-VM
+
+foreach ($VM in $VMs) {
+    Get-CDDrive -VM $VM |
+        Set-CDDrive -NoMedia -Connected:$false -StartConnected:$false -Confirm:$false
+}
+```
+
+#### **2 - Datacenter-Wide**
+```powershell
+$Datacenter = Get-Datacenter -Name "Datacenter01"
+$VMs = Get-VM -Location $Datacenter
+
+foreach ($VM in $VMs) {
+    Get-CDDrive -VM $VM |
+        Set-CDDrive -NoMedia -Connected:$false -StartConnected:$false -Confirm:$false
+}
+```
+
+#### **3 - Cluster-Wide**
+```powershell
+$Cluster = Get-Cluster -Name "Cluster01"
+$VMs = Get-VM -Location $Cluster
+
+foreach ($VM in $VMs) {
+    Get-CDDrive -VM $VM |
+        Set-CDDrive -NoMedia -Connected:$false -StartConnected:$false -Confirm:$false
+}
+```
+
+#### **4 - ESXi Host-Wide**
+```powershell
+$VMHost = Get-VMHost -Name "ESXi01"
+$VMs = Get-VM -Location $VMHost
+
+foreach ($VM in $VMs) {
+    Get-CDDrive -VM $VM |
+        Set-CDDrive -NoMedia -Connected:$false -StartConnected:$false -Confirm:$false
+}
+```
+
+### Conclusion:
+For those times when you need to tell everyone to get out of the pool.
